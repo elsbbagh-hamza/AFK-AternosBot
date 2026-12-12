@@ -1,7 +1,7 @@
 {
-    "host": "name.aternos.me",
-    "port": "99999",
-    "username": "MinecraftBot",
+    "host": "croclatessmp.aternos.me",
+    "port": "45850",
+    "username": "NewAFKBot",
     "edition": "java",
-    "javaVersion": "1.21.11"
+    "javaVersion": "26.2"
 }
